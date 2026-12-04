@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Binary Tree/Binary Tree.vcxproj" Id="a1712d74-a2a8-4c70-b150-5d5ccbd3e5e5" />
+</Solution>

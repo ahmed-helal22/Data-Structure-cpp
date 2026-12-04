@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Selection&amp;Insertion&amp;Bubble_Sort/Selection&amp;Insertion&amp;Bubble_Sort.vcxproj" />
+</Solution>
